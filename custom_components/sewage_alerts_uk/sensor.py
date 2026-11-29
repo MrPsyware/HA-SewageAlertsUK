@@ -40,7 +40,10 @@ async def async_setup_entry(hass, entry, async_add_entities):
 
 
 class UpstreamSensor(WatchEntity, SensorEntity):
-    _unrecorded_attributes = frozenset({"river_geometry", "downstream_paths"})
+    _unrecorded_attributes = WatchEntity._unrecorded_attributes | {
+        "river_geometry",
+        "downstream_paths",
+    }
 
     def __init__(self, coordinator, entry, key, name):
         super().__init__(coordinator, entry, key)

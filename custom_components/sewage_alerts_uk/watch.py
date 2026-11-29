@@ -148,6 +148,7 @@ class WatchCoordinator(DataUpdateCoordinator[WatchState]):
 class WatchEntity(CoordinatorEntity):
     _attr_has_entity_name = True
     _attr_attribution = ATTRIBUTION
+    _unrecorded_attributes = frozenset({"outfalls"})
 
     def __init__(self, coordinator, entry, key):
         super().__init__(coordinator)

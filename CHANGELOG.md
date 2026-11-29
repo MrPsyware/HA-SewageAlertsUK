@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.2 — 2026-11-29
+
+- Keep the full outfall list available to live dashboards and templates while
+  excluding it from Recorder history. This prevents large lists from pushing
+  watch attributes past Recorder's 16 KiB limit.
+
 ## 0.7.1 — 2026-11-28
 
 - Select an outfall from the dashboard card's list to highlight its map marker
